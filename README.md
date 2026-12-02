@@ -1,3 +1,6 @@
+> **Maintained by [Chaitanya Dhamdhere](https://github.com/chaitu0608)** as part of [Agent Stack](https://github.com/chaitu0608/agent-stack).
+> Swarm guide: [AGENT-STACK.md](AGENT-STACK.md) · Upstream: [GoogleCloudPlatform/cloud-run-mcp](https://github.com/GoogleCloudPlatform/cloud-run-mcp) · License: Apache-2.0
+
 # Cloud Run MCP server and Gemini CLI extension
 
 Enable MCP-compatible AI agents to deploy apps to Cloud Run.
